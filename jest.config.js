@@ -23,7 +23,7 @@ export default {
   ],
   coverageDirectory: '<rootDir>/coverage',
   transform: {
-    '^.+\\.js$': 'babel-jest'
+    '^.+\\.m?js$': 'babel-jest'
   },
   transformIgnorePatterns: [
     `node_modules/(?!${[
@@ -31,6 +31,7 @@ export default {
       'node-fetch', // Supports ESM only
       '@defra/forms-engine-plugin',
       '@defra/forms-model',
+      '@joi/date', // Supports ESM only
       'nanoid',
       'slug',
       'geodesy'
